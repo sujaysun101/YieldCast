@@ -14,7 +14,7 @@ const features = [
     step: "02",
     title: "AI Brand Matching & Lead Gen",
     description:
-      "Our model cross-references your audience profile against thousands of brands actively looking for niche podcast placements. No cold Googling required.",
+      "Our model cross-references your audience profile against brands actively looking for niche podcast placements. No cold Googling required.",
     bullets: ["Real-time brand database scan", "Fit-score ranking 0–100", "Direct decision-maker contacts"],
   },
   {
@@ -26,35 +26,11 @@ const features = [
   },
 ];
 
-const testimonials = [
-  {
-    name: "Priya Menon",
-    show: "The Indie Founder Files",
-    downloads: "12k / ep",
-    quote:
-      "I landed a $4,800/month sponsorship within two weeks. The pitch email YieldCast wrote was better than anything I could have drafted myself.",
-  },
-  {
-    name: "Marcus Webb",
-    show: "Dark Matter Finance",
-    downloads: "28k / ep",
-    quote:
-      "The audience psychographic report alone is worth the subscription. I finally had data to back up why my listeners convert better than a show 10× my size.",
-  },
-  {
-    name: "Chiara Romano",
-    show: "Slow Burn Wellness",
-    downloads: "7k / ep",
-    quote:
-      "I used to spend 6 hours a week chasing sponsors. YieldCast cut that to 20 minutes. The brand matches are scarily accurate for my niche.",
-  },
-];
-
-const stats = [
-  { value: "$2.4M", label: "Sponsorship revenue unlocked" },
-  { value: "340+", label: "Independent shows onboarded" },
-  { value: "18 days", label: "Avg. time to first deal" },
-  { value: "94%", label: "Brand match accuracy" },
+const highlights = [
+  "Analyses your podcast content",
+  "Profiles your audience",
+  "Matches you with niche brands",
+  "Drafts your sponsor pitch",
 ];
 
 export default function LandingPage() {
@@ -71,7 +47,6 @@ export default function LandingPage() {
           </div>
           <div className="hidden md:flex items-center gap-8 text-sm text-white/60">
             <a href="#features" className="hover:text-white transition-colors">Features</a>
-            <a href="#testimonials" className="hover:text-white transition-colors">Stories</a>
           </div>
           <div className="flex items-center gap-3">
             <ClerkLoaded>
@@ -79,7 +54,7 @@ export default function LandingPage() {
                 <button className="btn-ghost text-sm py-2 px-4">Log in</button>
               </SignInButton>
               <SignUpButton mode="redirect">
-                <button className="btn-primary text-sm py-2 px-4">Get started free</button>
+                <button className="btn-primary text-sm py-2 px-4">Get started</button>
               </SignUpButton>
               <UserButton appearance={{ elements: { avatarBox: "w-8 h-8" } }} />
             </ClerkLoaded>
@@ -94,7 +69,7 @@ export default function LandingPage() {
 
         <div className="inline-flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/25 rounded-full px-4 py-1.5 text-emerald-400 text-sm font-medium mb-8">
           <span className="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse" />
-          Now in public beta — 14 days free
+          Now in public beta
         </div>
 
         <h1 className="text-5xl md:text-7xl font-extrabold text-white leading-tight tracking-tight max-w-4xl">
@@ -123,12 +98,11 @@ export default function LandingPage() {
           </button>
         </div>
 
-        {/* Stats */}
+        {/* What YieldCast does */}
         <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 w-full max-w-3xl">
-          {stats.map((s) => (
-            <div key={s.label} className="flex flex-col items-center">
-              <span className="text-3xl font-extrabold text-emerald-400">{s.value}</span>
-              <span className="text-white/40 text-sm mt-1 text-center">{s.label}</span>
+          {highlights.map((h) => (
+            <div key={h} className="flex flex-col items-center">
+              <span className="text-white/60 text-base font-medium mt-1 text-center">{h}</span>
             </div>
           ))}
         </div>
@@ -164,39 +138,6 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section id="testimonials" className="py-24 px-4 bg-[#0a1628]/50">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-16">
-            <p className="text-emerald-400 text-sm font-semibold uppercase tracking-widest mb-3">Creator stories</p>
-            <h2 className="text-4xl md:text-5xl font-bold text-white">Built for shows like yours.</h2>
-          </div>
-          <div className="grid md:grid-cols-3 gap-6">
-            {testimonials.map((t) => (
-              <div key={t.name} className="card p-7 flex flex-col">
-                <div className="flex gap-1 mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <svg key={i} className="w-4 h-4 text-emerald-400 fill-emerald-400" viewBox="0 0 24 24">
-                      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                    </svg>
-                  ))}
-                </div>
-                <p className="text-white/70 text-sm leading-relaxed flex-1">&ldquo;{t.quote}&rdquo;</p>
-                <div className="mt-6 pt-5 border-t border-white/10 flex items-center justify-between">
-                  <div>
-                    <p className="text-white font-semibold text-sm">{t.name}</p>
-                    <p className="text-white/35 text-xs mt-0.5">{t.show}</p>
-                  </div>
-                  <span className="text-xs bg-emerald-500/10 text-emerald-400 px-2.5 py-1 rounded-full font-medium">
-                    {t.downloads}
-                  </span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Final CTA */}
       <section className="py-24 px-4">
         <div className="max-w-3xl mx-auto text-center">
@@ -215,7 +156,6 @@ export default function LandingPage() {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
             </Link>
-            <p className="text-white/25 text-xs mt-4">No credit card required · 14-day free trial</p>
           </div>
         </div>
       </section>
