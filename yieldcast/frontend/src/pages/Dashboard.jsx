@@ -30,18 +30,18 @@ const DEMO_RESULT = {
     { name: 'Superhuman', category: 'Productivity', fit_score: 74, reason: 'Premium email for power users. Audience is productivity-obsessed.', contact: 'growth@superhuman.com' },
   ],
   pitch_emails: [
-    `Subject: Partnership opportunity — The Indie Founder Files × Notion
+    `Subject: Partnership opportunity — Sample podcast × Notion
 
 Hi [Name],
 
-I run The Indie Founder Files, a podcast for early-stage and growth-stage founders hitting 12,000 downloads per episode. Our listeners are exactly the hyper-productive, tool-obsessed operators that Notion is built for.
+I run Sample podcast, a podcast for early-stage and growth-stage founders. Our listeners are exactly the hyper-productive, tool-obsessed operators that Notion is built for.
 
-I'd love to explore a sponsorship that puts Notion in front of 12k decision-makers each week — people who are actively building workflows, hiring teams, and scaling their companies.
+I'd love to explore a sponsorship that puts Notion in front of our decision-maker audience each week — people who are actively building workflows, hiring teams, and scaling their companies.
 
 What I'm offering:
 • 60-second mid-roll read (host-read, fully scripted or talking points)
 • Dedicated show-notes section with tracked link
-• Optional social post to 8k LinkedIn followers
+• Optional social post to our LinkedIn followers
 
 I believe we can drive meaningful trials. Happy to share our audience data and previous sponsor results.
 
@@ -49,14 +49,14 @@ Would a 15-minute call this week work?
 
 Best,
 [Your Name]
-The Indie Founder Files`,
-    `Subject: A niche sponsorship fit — The Indie Founder Files × Linear
+Sample podcast`,
+    `Subject: A niche sponsorship fit — Sample podcast × Linear
 
 Hi [Name],
 
 I've admired how Linear has grown by winning engineering teams who care about craft. My audience — founders and senior ICs building early-stage companies — is exactly that cohort.
 
-At 12,000 downloads per episode, The Indie Founder Files reaches the people who choose the tools their whole team adopts. A sponsorship here isn't just impressions — it's a product recommendation from a trusted voice.
+Sample podcast reaches the people who choose the tools their whole team adopts. A sponsorship here isn't just impressions — it's a product recommendation from a trusted voice.
 
 I'd love to chat about a trial run. Are you open to a quick call?
 

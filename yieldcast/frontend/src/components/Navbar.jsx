@@ -17,7 +17,6 @@ export default function Navbar() {
         {/* Desktop links */}
         <div className="hidden md:flex items-center gap-8 text-sm text-white/60">
           <a href="#features" className="hover:text-white transition-colors">Features</a>
-          <a href="#testimonials" className="hover:text-white transition-colors">Stories</a>
           <a href="#" className="hover:text-white transition-colors">Pricing</a>
         </div>
 
@@ -26,7 +25,7 @@ export default function Navbar() {
             Log in
           </button>
           <button onClick={() => navigate('/dashboard')} className="btn-primary text-sm py-2 px-4">
-            Get started free
+            Get started
           </button>
         </div>
 
@@ -39,10 +38,9 @@ export default function Navbar() {
       {open && (
         <div className="md:hidden bg-navy-900 border-t border-white/8 px-4 py-4 flex flex-col gap-4">
           <a href="#features" className="text-white/60 hover:text-white text-sm" onClick={() => setOpen(false)}>Features</a>
-          <a href="#testimonials" className="text-white/60 hover:text-white text-sm" onClick={() => setOpen(false)}>Stories</a>
           <a href="#" className="text-white/60 hover:text-white text-sm">Pricing</a>
           <button onClick={() => navigate('/dashboard')} className="btn-primary text-sm mt-2">
-            Get started free
+            Get started
           </button>
         </div>
       )}
