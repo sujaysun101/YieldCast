@@ -51,7 +51,7 @@ const PLATFORMS = [
 ];
 
 const DEMO: AnalysisResult = {
-  _meta: { title: "The Indie Founder Files", creator: "Priya Menon", thumbnail: "", platform: "youtube" },
+  _meta: { title: "Sample podcast", creator: "Sample creator", thumbnail: "", platform: "youtube" },
   audience_profile: {
     age_range: "28–42",
     primary_interests: ["Entrepreneurship", "Productivity", "B2B SaaS", "Remote Work"],
@@ -74,9 +74,9 @@ const DEMO: AnalysisResult = {
     { name: "Superhuman", category: "Productivity", fit_score: 74, reason: "Premium email for power users — productivity-obsessed audience.", contact: "growth@superhuman.com" },
   ],
   pitch_emails: [
-    `Subject: Partnership opportunity — The Indie Founder Files × Notion\n\nHi [Name],\n\nI run The Indie Founder Files, a podcast for growth-stage founders hitting 12,000 downloads per episode. Our listeners are the hyper-productive operators that Notion is built for.\n\nI'd love to explore a sponsorship that puts Notion in front of 12k decision-makers each week.\n\nWhat I'm offering:\n• 60-second mid-roll read (host-read)\n• Dedicated show-notes section with tracked link\n• Optional social post to 8k LinkedIn followers\n\nWould a 15-minute call this week work?\n\nBest,\n[Your Name]`,
-    `Subject: Niche fit — The Indie Founder Files × Linear\n\nHi [Name],\n\nMy audience — founders and senior ICs at early-stage companies — are exactly the people who choose the tools their whole team adopts.\n\nAt 12,000 downloads per episode, a sponsorship here is a product recommendation from a trusted voice, not just impressions.\n\nOpen to a quick call?\n\n[Your Name]`,
-    `Subject: Sponsor slot — The Indie Founder Files × Loom\n\nHi [Name],\n\nRemote work is a recurring theme on my show, and Loom is the tool founders mention more than almost any other.\n\n12k downloads per episode, 92% completion rate, decision-maker audience. Happy to share the full media kit.\n\n[Your Name]`,
+    `Subject: Partnership opportunity — Sample podcast × Notion\n\nHi [Name],\n\nI run Sample podcast, a podcast for growth-stage founders. Our listeners are the hyper-productive operators that Notion is built for.\n\nI'd love to explore a sponsorship that puts Notion in front of our decision-maker audience each week.\n\nWhat I'm offering:\n• 60-second mid-roll read (host-read)\n• Dedicated show-notes section with tracked link\n• Optional social post to our LinkedIn followers\n\nWould a 15-minute call this week work?\n\nBest,\n[Your Name]`,
+    `Subject: Niche fit — Sample podcast × Linear\n\nHi [Name],\n\nMy audience — founders and senior ICs at early-stage companies — are exactly the people who choose the tools their whole team adopts.\n\nA sponsorship here is a product recommendation from a trusted voice, not just impressions.\n\nOpen to a quick call?\n\n[Your Name]`,
+    `Subject: Sponsor slot — Sample podcast × Loom\n\nHi [Name],\n\nRemote work is a recurring theme on my show, and Loom is the tool founders mention more than almost any other.\n\nA decision-maker audience. Happy to share the full media kit.\n\n[Your Name]`,
   ],
 };
 
